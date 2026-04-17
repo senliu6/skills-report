@@ -1,0 +1,17 @@
+# Build output
+skills
+skills-report
+
+# Web
+web/node_modules/
+web/dist/
+
+# Runtime data
+.skills/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
